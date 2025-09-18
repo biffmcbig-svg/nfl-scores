@@ -1,0 +1,37 @@
+// Set up the URL for the API and your API Key
+const apiKey = 'YOUR_API_KEY';
+const apiUrl = 'https://api.football-data.org/v4/competitions/NFL/games';
+
+// Fetch the data from the API
+async function fetchScores() {
+  try {
+    const response = await fetch(apiUrl, {
+      headers: { 'X-Auth-Token': apiKey }
+    });
+    const data = await response.json();
+    
+    // Call the function to display scores once data is fetched
+    displayScores(data.matches);
+  } catch (error) {
+    console.error('Error fetching NFL scores:', error);
+  }
+}
+
+// Function to display scores on the website
+function displayScores(matches) {
+  const scoreList = document.getElementById('score-list');
+  scoreList.innerHTML = ''; // Clear any previous data
+
+  matches.forEach(match => {
+    const row = document.createElement('tr');
+    row.innerHTML = `
+      <td>${match.homeTeam.name} vs ${match.awayTeam.name}</td>
+      <td>${match.score.fullTime.homeTeam} - ${match.score.fullTime.awayTeam}</td>
+      <td>${new Date(match.utcDate).toLocaleString()}</td>
+    `;
+    scoreList.appendChild(row);
+  });
+}
+
+// Fetch the scores when the page loads
+window.onload = fetchScores;
