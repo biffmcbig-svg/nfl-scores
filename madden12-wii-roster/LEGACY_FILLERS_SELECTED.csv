@@ -1,0 +1,597 @@
+Team_ID,Team,PGID,First_Name,Last_Name,Madden12_Position_Enum,Madden12_Overall,Original_Jersey,Assigned_Jersey,Jersey_Action
+1,Bears,27257,Jay,Cutler,0,85,6,3,Renumbered to protect Madden 27 number
+1,Bears,28447,Matt,Forte,1,87,22,22,Kept original number
+1,Bears,15586,Chester,Taylor,1,75,29,5,Renumbered to protect Madden 27 number
+1,Bears,27209,Devin,Hester,3,83,23,23,Kept original number
+1,Bears,28358,Earl,Bennett,3,77,80,80,Kept original number
+1,Bears,28408,Chris,Williams,6,84,74,74,Kept original number
+1,Bears,27053,Frank,Omiyale,5,74,68,68,Kept original number
+1,Bears,16665,Anthony,Adams,12,82,95,95,Kept original number
+1,Bears,28371,Marcus,Harrison,12,65,99,51,Renumbered to protect Madden 27 number
+1,Bears,16589,Lance,Briggs,15,94,55,7,Renumbered to protect Madden 27 number
+1,Bears,16693,Pisa,Tinoisamoa,13,76,59,59,Kept original number
+1,Bears,16588,Charles,Tillman,16,85,33,33,Kept original number
+1,Bears,27145,Chris,Harris,17,85,46,46,Kept original number
+1,Bears,27334,Tim,Jennings,16,80,26,26,Kept original number
+1,Bears,27154,Robbie,Gould,19,95,9,9,Kept original number
+1,Bears,27929,Greg,Olsen,4,88,82,82,Kept original number
+1,Bears,28493,Zackary ,Bowman,16,76,35,35,Kept original number
+1,Bears,26836,Josh,Bullocks,18,74,36,36,Kept original number
+1,Bears,27205,Danieal,Manning,18,73,38,38,Kept original number
+2,Bengals,28189,Jordan,Palmer,0,62,5,3,Renumbered to protect Madden 27 number
+2,Bengals,26627,Cedric,Benson,1,79,32,32,Kept original number
+2,Bengals,27943,Brian,Leonard,1,66,40,40,Kept original number
+2,Bengals,28356,Andre,Caldwell,3,76,87,87,Kept original number
+2,Bengals,28449,Jerome,Simpson,3,74,89,4,Renumbered to protect Madden 27 number
+2,Bengals,27243,Andrew,Whitworth,5,85,77,77,Kept original number
+2,Bengals,28643,Kyle,Cook,7,79,64,50,Renumbered to protect Madden 27 number
+2,Bengals,28411,Anthony,Collins,5,75,73,73,Kept original number
+2,Bengals,17398,Antwan,Odom,11,86,98,98,Kept original number
+2,Bengals,27884,Domata,Peko,12,84,94,94,Kept original number
+2,Bengals,28375,Keith,Rivers,15,85,55,7,Renumbered to protect Madden 27 number
+2,Bengals,27322,Brandon,Johnson,15,74,59,59,Kept original number
+2,Bengals,27916,Leon,Hall,16,89,29,10,Renumbered to protect Madden 27 number
+2,Bengals,16624,Chris,Crocker,17,80,42,11,Renumbered to protect Madden 27 number
+2,Bengals,27913,Reggie,Nelson,18,75,20,20,Kept original number
+2,Bengals,28369,Pat,Sims,12,78,90,90,Kept original number
+2,Bengals,17428,Tank,Johnson,12,76,99,99,Kept original number
+2,Bengals,17413,Robert,Geathers,10,73,91,91,Kept original number
+2,Bengals,27291,Jonathan,Fanene,10,73,68,68,Kept original number
+3,Bills,27061,Ryan,Fitzpatrick,0,80,14,14,Kept original number
+3,Bills,28653,Corey,McIntyre,2,73,38,38,Kept original number
+3,Bills,17319,Lee,Evans,3,85,83,83,Kept original number
+3,Bills,26734,Roscoe,Parrish,3,74,11,11,Kept original number
+3,Bills,26619,Geoff,Hangartner,7,75,63,50,Renumbered to protect Madden 27 number
+3,Bills,28421,Chad,Rinehart,6,74,76,76,Kept original number
+3,Bills,28557,Demetrius,Bell,5,68,77,77,Kept original number
+3,Bills,27294,Kyle,Williams,12,93,95,95,Kept original number
+3,Bills,17422,Dwan,Edwards,11,89,98,98,Kept original number
+3,Bills,27914,Paul,Posluszny,14,84,51,51,Kept original number
+3,Bills,26752,Shawne,Merriman,15,81,55,55,Kept original number
+3,Bills,17050,Terrence,McGee,16,83,24,1,Renumbered to protect Madden 27 number
+3,Bills,27292,Donte,Whitner,18,81,20,20,Kept original number
+3,Bills,28385,Leodis,McKelvin,16,79,28,28,Kept original number
+3,Bills,16659,Bryan,Scott,18,78,43,43,Kept original number
+3,Bills,16638,Drayton,Florence,16,77,29,29,Kept original number
+3,Bills,28258,George,Wilson,18,75,37,37,Kept original number
+3,Bills,26499,Spencer,Johnson,11,73,91,53,Renumbered to protect Madden 27 number
+4,Broncos,26675,Kyle,Orton,0,82,8,8,Kept original number
+4,Broncos,14133,Correll,Buckhalter,1,74,28,28,Kept original number
+4,Broncos,16667,Brandon,Lloyd,3,92,84,84,Kept original number
+4,Broncos,14842,Jabar,Gaffney,3,80,10,4,Renumbered to protect Madden 27 number
+4,Broncos,28406,Ryan,Clady,5,94,78,78,Kept original number
+4,Broncos,27303,Chris,Kuper,8,84,73,73,Kept original number
+4,Broncos,28046,Ryan,Harris,9,82,74,51,Renumbered to protect Madden 27 number
+4,Broncos,27263,Elvis,Dumervil,11,99,92,92,Kept original number
+4,Broncos,28043,Ryan,McBean,12,75,98,98,Kept original number
+4,Broncos,17441,D.J.,Williams,13,88,55,55,Kept original number
+4,Broncos,1523,Champ,Bailey,16,97,24,24,Kept original number
+4,Broncos,14757,Renaldo,Hill,18,79,23,23,Kept original number
+4,Broncos,1113,Syd'Quan,Thompson,16,68,22,5,Renumbered to protect Madden 27 number
+4,Broncos,28446,Eddie,Royal,3,80,19,19,Kept original number
+4,Broncos,28229,Matt,Prater,19,80,5,6,Renumbered to protect Madden 27 number
+4,Broncos,1108,Zane,Beadles,6,78,68,68,Kept original number
+4,Broncos,14199,Russ,Hochstein,7,77,71,71,Kept original number
+4,Broncos,1109,J.D.,Walton,7,74,50,52,Renumbered to protect Madden 27 number
+5,Browns,1115,Colt,McCoy,0,77,12,12,Kept original number
+5,Browns,27309,Lawrence,Vickers,2,90,47,47,Kept original number
+5,Browns,27085,Josh,Cribbs,3,82,16,16,Kept original number
+5,Browns,27957,Chansi,Stuckey,3,71,83,83,Kept original number
+5,Browns,27901,Joe,Thomas,5,94,73,73,Kept original number
+5,Browns,16549,Eric,Steinbach,6,86,65,65,Kept original number
+5,Browns,1118,Shawn,Lauvao,8,72,66,66,Kept original number
+5,Browns,28533,Ahtyba,Rubin,12,82,71,51,Renumbered to protect Madden 27 number
+5,Browns,26649,Matt,Roth,13,86,53,53,Kept original number
+5,Browns,27252,D'Qwell,Jackson,14,84,52,52,Kept original number
+5,Browns,1119,Joe,Haden,16,86,23,23,Kept original number
+5,Browns,27985,Eric ,Wright,16,80,21,2,Renumbered to protect Madden 27 number
+5,Browns,1120,T.J.,Ward,18,80,43,43,Kept original number
+5,Browns,28429,Peyton,Hillis,1,89,40,40,Kept original number
+5,Browns,17344,Benjamin,Watson,4,84,82,82,Kept original number
+5,Browns,15416,Scott,Fujita,15,82,99,99,Kept original number
+5,Browns,27353,Chris,Gocong,13,81,51,11,Renumbered to protect Madden 27 number
+5,Browns,27889,Abram,Elam,17,77,26,26,Kept original number
+6,Buccaneers,745,Josh,Johnson,0,66,11,1,Renumbered to protect Madden 27 number
+6,Buccaneers,26506,Earnest,Graham,2,76,34,5,Renumbered to protect Madden 27 number
+6,Buccaneers,26629,Carnell,Williams,1,74,24,24,Kept original number
+6,Buccaneers,1126,Mike,Williams,3,85,19,19,Kept original number
+6,Buccaneers,1125,Arrelious,Benn,3,72,17,17,Kept original number
+6,Buccaneers,27244,Davin,Joseph,8,89,75,75,Kept original number
+6,Buccaneers,16562,Jeff,Faine,7,88,52,51,Renumbered to protect Madden 27 number
+6,Buccaneers,27553,Donald,Penn,5,84,70,70,Kept original number
+6,Buccaneers,1127,Gerald,McCoy,12,80,93,93,Kept original number
+6,Buccaneers,28232,Stylez,White,11,71,91,53,Renumbered to protect Madden 27 number
+6,Buccaneers,26759,Barrett,Ruud,14,86,51,8,Renumbered to protect Madden 27 number
+6,Buccaneers,28520,Geno,Hayes,15,80,54,54,Kept original number
+6,Buccaneers,28387,Aqib,Talib,16,85,25,10,Renumbered to protect Madden 27 number
+6,Buccaneers,27994,Tanard,Jackson,17,85,36,36,Kept original number
+6,Buccaneers,17498,Sean,Jones,18,81,26,26,Kept original number
+6,Buccaneers,17342,Kellen,Winslow,4,89,82,82,Kept original number
+6,Buccaneers,28463,Jeremy,Zuttah,7,77,76,76,Kept original number
+6,Buccaneers,28008,Quincy,Black,13,73,58,58,Kept original number
+6,Buccaneers,1128,Brian,Price,12,70,92,92,Kept original number
+7,Cardinals,26674,Derek,Anderson,0,70,3,5,Renumbered to protect Madden 27 number
+7,Cardinals,28499,Tim ,Hightower,1,74,34,34,Kept original number
+7,Cardinals,17315,Larry,Fitzgerald,3,95,11,11,Kept original number
+7,Cardinals,27983,Steve,Breaston,3,82,15,15,Kept original number
+7,Cardinals,27245,Deuce,Lutui,8,82,76,76,Kept original number
+7,Cardinals,28247,Lyle,Sendlein,7,73,63,63,Kept original number
+7,Cardinals,28428,Brandon,Keith,9,72,72,51,Renumbered to protect Madden 27 number
+7,Cardinals,17420,Darnell,Dockett,11,91,90,90,Kept original number
+7,Cardinals,28363,Calais,Campbell,10,79,93,93,Kept original number
+7,Cardinals,16632,Gerald,Hayes,14,85,54,54,Kept original number
+7,Cardinals,15673,Paris,Lenon,14,75,51,6,Renumbered to protect Madden 27 number
+7,Cardinals,14341,Adrian,Wilson,18,94,24,24,Kept original number
+7,Cardinals,26869,Kerry,Rhodes,17,89,25,8,Renumbered to protect Madden 27 number
+7,Cardinals,28133,Trumaine,McBride,16,71,23,9,Renumbered to protect Madden 27 number
+7,Cardinals,14779,Jay,Feely,19,89,4,13,Renumbered to protect Madden 27 number
+7,Cardinals,27070,Ben,Graham,20,78,5,16,Renumbered to protect Madden 27 number
+7,Cardinals,27902,Alan,Branch,11,75,78,78,Kept original number
+7,Cardinals,28354,Early,Doucet,3,74,80,80,Kept original number
+7,Cardinals,27031,Stephen,Spach,4,72,83,83,Kept original number
+8,Chargers,26641,Darren,Sproles,1,78,43,43,Kept original number
+8,Chargers,26741,Vincent,Jackson,3,88,83,5,Renumbered to protect Madden 27 number
+8,Chargers,27180,Malcom,Floyd,3,81,80,80,Kept original number
+8,Chargers,26434,Kris,Dielman,6,94,68,68,Kept original number
+8,Chargers,27247,Marcus,McNeill,5,88,73,73,Kept original number
+8,Chargers,27822,Jeromey,Clary,9,67,66,50,Renumbered to protect Madden 27 number
+8,Chargers,26764,Luis,Castillo,11,88,93,51,Renumbered to protect Madden 27 number
+8,Chargers,17402,Shaun,Phillips,13,93,95,95,Kept original number
+8,Chargers,27974,Brandon,Siler,14,77,59,59,Kept original number
+8,Chargers,27992,Eric ,Weddle,17,88,32,32,Kept original number
+8,Chargers,28389,Antoine,Cason,16,80,20,7,Renumbered to protect Madden 27 number
+8,Chargers,28122,Paul ,Oliver,18,68,27,27,Kept original number
+8,Chargers,17523,Antonio,Gates,4,99,85,85,Kept original number
+8,Chargers,17517,Nate,Kaeding,19,95,10,12,Renumbered to protect Madden 27 number
+8,Chargers,17534,Mike,Scifres,20,86,5,13,Renumbered to protect Madden 27 number
+8,Chargers,26445,Patrick,Crayton,3,77,12,14,Renumbered to protect Madden 27 number
+8,Chargers,28625,Mike,Tolbert,1,76,35,35,Kept original number
+8,Chargers,26822,Kevin,Burnett,14,76,99,99,Kept original number
+9,Chiefs,27037,Matt,Cassel,0,86,7,3,Renumbered to protect Madden 27 number
+9,Chiefs,28343,Jamaal,Charles,1,93,25,25,Kept original number
+9,Chiefs,27910,Dwayne,Bowe,3,90,82,82,Kept original number
+9,Chiefs,14164,Chris,Chambers,3,76,84,84,Kept original number
+9,Chiefs,16022,Brian,Waters,6,91,54,54,Kept original number
+9,Chiefs,26441,Ryan,Lilja,8,86,65,50,Renumbered to protect Madden 27 number
+9,Chiefs,28413,Branden,Albert,5,86,76,51,Renumbered to protect Madden 27 number
+9,Chiefs,28366,Glenn,Dorsey,11,83,72,72,Kept original number
+9,Chiefs,14266,Ron,Edwards,12,82,95,53,Renumbered to protect Madden 27 number
+9,Chiefs,27235,Tamba,Hali,15,91,91,6,Renumbered to protect Madden 27 number
+9,Chiefs,26748,Derrick,Johnson,14,83,56,10,Renumbered to protect Madden 27 number
+9,Chiefs,28390,Brandon,Flowers,16,90,24,24,Kept original number
+9,Chiefs,15298,Jon,McGraw,17,74,47,47,Kept original number
+9,Chiefs,28628,Maurice,Leggett,16,68,31,11,Renumbered to protect Madden 27 number
+9,Chiefs,26820,Dustin,Colquitt,20,88,2,12,Renumbered to protect Madden 27 number
+9,Chiefs,27557,Rudy,Niswanger,7,77,64,64,Kept original number
+9,Chiefs,27283,Leonard,Pope,4,75,45,45,Kept original number
+9,Chiefs,17446,Demorrio,Williams,14,72,53,13,Renumbered to protect Madden 27 number
+9,Chiefs,28515,Barry,Richardson,9,72,67,67,Kept original number
+10,Colts,27232,Joseph,Addai,1,81,29,29,Kept original number
+10,Colts,14150,Reggie,Wayne,3,98,87,87,Kept original number
+10,Colts,27946,Anthony,Gonzalez,3,73,11,11,Kept original number
+10,Colts,14212,Ryan,Diem,9,80,71,50,Renumbered to protect Madden 27 number
+10,Colts,27337,Charlie,Johnson,5,80,74,74,Kept original number
+10,Colts,28423,Mike,Pollak,8,76,78,78,Kept original number
+10,Colts,14840,Dwight,Freeney,11,91,93,93,Kept original number
+10,Colts,17025,Robert,Mathis,10,90,98,52,Renumbered to protect Madden 27 number
+10,Colts,17182,Gary,Brackett,14,84,58,58,Kept original number
+10,Colts,28044,Clint,Session,15,83,55,55,Kept original number
+10,Colts,27338,Antoine,Bethea,17,93,41,41,Kept original number
+10,Colts,26821,Kelvin,Hayden,16,84,26,4,Renumbered to protect Madden 27 number
+10,Colts,28312,Melvin,Bullitt,18,79,33,33,Kept original number
+10,Colts,16564,Dallas,Clark,4,99,44,44,Kept original number
+10,Colts,1323,Adam,Vinatieri,19,87,4,5,Renumbered to protect Madden 27 number
+10,Colts,28486,Jacob,Tamme,4,84,84,6,Renumbered to protect Madden 27 number
+10,Colts,27163,Aaron,Francisco,18,75,43,43,Kept original number
+10,Colts,28298,Daniel,Muir,12,73,90,54,Renumbered to protect Madden 27 number
+10,Colts,1161,Pat,Angerer,13,73,51,9,Renumbered to protect Madden 27 number
+11,Cowboys,17083,Tony,Romo,0,87,9,1,Renumbered to protect Madden 27 number
+11,Cowboys,28342,Felix,Jones,1,79,28,28,Kept original number
+11,Cowboys,27888,Miles,Austin,3,92,19,19,Kept original number
+11,Cowboys,17316,Roy,Williams,3,81,11,11,Kept original number
+11,Cowboys,14838,Andre,Gurode,7,93,65,65,Kept original number
+11,Cowboys,15711,Kyle,Kosier,6,84,63,63,Kept original number
+11,Cowboys,27967,Doug,Free,5,82,68,68,Kept original number
+11,Cowboys,27559,Jay,Ratliff,12,93,90,90,Kept original number
+11,Cowboys,17424,Igor,Olshansky,11,86,99,99,Kept original number
+11,Cowboys,26689,DeMarcus,Ware,15,96,94,94,Kept original number
+11,Cowboys,16646,Bradie,James,14,83,56,8,Renumbered to protect Madden 27 number
+11,Cowboys,16526,Terence,Newman,16,85,41,41,Kept original number
+11,Cowboys,28386,Mike,Jenkins,16,76,21,21,Kept original number
+11,Cowboys,28144,Alan,Ball,17,75,20,20,Kept original number
+11,Cowboys,16563,Jason,Witten,4,94,82,82,Kept original number
+11,Cowboys,17536,Mat,McBriar,20,88,1,10,Renumbered to protect Madden 27 number
+11,Cowboys,27924,Anthony,Spencer,13,82,93,93,Kept original number
+11,Cowboys,28481,Tashard,Choice,1,75,23,23,Kept original number
+12,Dolphins,28328,Chad,Henne,0,76,7,7,Kept original number
+12,Dolphins,27035,Lousaka,Polite,2,91,36,36,Kept original number
+12,Dolphins,26628,Ronnie,Brown,1,83,23,23,Kept original number
+12,Dolphins,27301,Brandon,Marshall,3,92,19,19,Kept original number
+12,Dolphins,28605,Davone,Bess,3,84,15,15,Kept original number
+12,Dolphins,28405,Jake,Long,5,96,77,77,Kept original number
+12,Dolphins,17371,Vernon,Carey,9,85,72,72,Kept original number
+12,Dolphins,26622,Richie,Incognito,6,79,68,68,Kept original number
+12,Dolphins,17418,Randy,Starks,11,93,94,94,Kept original number
+12,Dolphins,28025,Paul,Soliai,12,90,96,96,Kept original number
+12,Dolphins,17442,Karlos,Dansby,14,91,58,58,Kept original number
+12,Dolphins,26760,Channing,Crowder,14,79,52,5,Renumbered to protect Madden 27 number
+12,Dolphins,26413,Yeremiah,Bell,18,87,37,37,Kept original number
+12,Dolphins,26439,Benny,Sapp,16,70,27,27,Kept original number
+12,Dolphins,27407,Tyrone,Culver,18,65,29,29,Kept original number
+12,Dolphins,28456,Kendall,Langford,10,90,70,70,Kept original number
+12,Dolphins,28604,Dan,Carpenter,19,83,5,12,Renumbered to protect Madden 27 number
+12,Dolphins,28154,Brandon,Fields,20,80,2,13,Renumbered to protect Madden 27 number
+12,Dolphins,27340,Anthony,Fasano,4,75,80,80,Kept original number
+13,Eagles,27937,Kevin,Kolb,0,83,4,5,Renumbered to protect Madden 27 number
+13,Eagles,27226,Jerome,Harrison,1,75,33,7,Renumbered to protect Madden 27 number
+13,Eagles,28349,DeSean,Jackson,3,94,10,8,Renumbered to protect Madden 27 number
+13,Eagles,27354,Jason,Avant,3,77,81,81,Kept original number
+13,Eagles,26788,Todd,Herremans,6,90,79,79,Kept original number
+13,Eagles,27021,Jason,Peters,5,89,71,71,Kept original number
+13,Eagles,17172,Jamaal,Jackson,7,81,67,67,Kept original number
+13,Eagles,27044,Trent,Cole,11,90,58,58,Kept original number
+13,Eagles,26830,Mike,Patterson,12,86,98,50,Renumbered to protect Madden 27 number
+13,Eagles,28014,Stewart,Bradley,15,81,55,55,Kept original number
+13,Eagles,27239,Ernie,Sims,15,76,50,9,Renumbered to protect Madden 27 number
+13,Eagles,17073,Asante,Samuel,16,93,22,22,Kept original number
+13,Eagles,17131,Quintin,Mikell,18,88,27,12,Renumbered to protect Madden 27 number
+13,Eagles,26762,Marlin,Jackson,17,80,28,28,Kept original number
+13,Eagles,28108,Brent,Celek,4,85,87,14,Renumbered to protect Madden 27 number
+13,Eagles,27210,Brodrick,Bunkley,12,80,97,97,Kept original number
+13,Eagles,1186,Nate,Allen,17,77,29,15,Renumbered to protect Madden 27 number
+13,Eagles,14794,Juqua,Parker,10,75,75,75,Kept original number
+13,Eagles,27544,Rashad,Jeanty,13,75,94,94,Kept original number
+14,Falcons,16569,Ovie,Mughelli,2,95,34,34,Kept original number
+14,Falcons,17297,Michael,Turner,1,90,33,33,Kept original number
+14,Falcons,26728,Roddy,White,3,99,84,84,Kept original number
+14,Falcons,17320,Michael,Jenkins,3,77,12,2,Renumbered to protect Madden 27 number
+14,Falcons,11951,Todd,McClure,7,93,62,62,Kept original number
+14,Falcons,17382,Tyson,Clabo,9,87,77,77,Kept original number
+14,Falcons,28410,Sam,Baker,5,87,72,72,Kept original number
+14,Falcons,26832,Jonathan,Babineaux,12,87,95,95,Kept original number
+14,Falcons,28504,Kroy,Biermann,10,77,71,50,Renumbered to protect Madden 27 number
+14,Falcons,28383,Curtis,Lofton,14,91,50,9,Renumbered to protect Madden 27 number
+14,Falcons,28026,Stephen,Nicholas,13,75,54,10,Renumbered to protect Madden 27 number
+14,Falcons,28301,Brent,Grimes,16,85,20,20,Kept original number
+14,Falcons,28398,Thomas,Decoud,17,80,28,28,Kept original number
+14,Falcons,15631,Brian,Williams,16,76,29,29,Kept original number
+14,Falcons,27114,Harvey,Dahl,8,87,73,73,Kept original number
+14,Falcons,15694,Matt,Bryant,19,84,3,13,Renumbered to protect Madden 27 number
+14,Falcons,27930,Justin,Blalock,6,83,63,51,Renumbered to protect Madden 27 number
+14,Falcons,27096,Michael,Koenen,20,82,9,15,Renumbered to protect Madden 27 number
+14,Falcons,27900,Jamaal,Anderson,10,76,98,98,Kept original number
+15,49ers,26669,Alex,Smith,0,75,11,11,Kept original number
+15,49ers,26639,Frank,Gore,1,89,21,21,Kept original number
+15,49ers,28519,Josh,Morgan,3,78,84,84,Kept original number
+15,49ers,27907,Ted,Ginn,3,75,19,19,Kept original number
+15,49ers,15354,Eric,Heitmann,7,87,66,66,Kept original number
+15,49ers,26851,Adam,Snyder,8,82,68,50,Renumbered to protect Madden 27 number
+15,49ers,28415,Chilo,Rachal,8,80,62,62,Kept original number
+15,49ers,14254,Justin,Smith,11,95,94,94,Kept original number
+15,49ers,16986,Aubrayo,Franklin,12,91,92,51,Renumbered to protect Madden 27 number
+15,49ers,27928,Patrick,Willis,14,99,52,52,Kept original number
+15,49ers,27266,Manny,Lawson,13,80,99,99,Kept original number
+15,49ers,14320,Nate,Clements,16,84,22,22,Kept original number
+15,49ers,24157,Shawntae,Spencer,16,81,36,36,Kept original number
+15,49ers,28040,Dashon,Goldson,17,79,38,38,Kept original number
+15,49ers,26391,Andy,Lee,20,90,4,4,Kept original number
+15,49ers,27282,Vernon,Davis,4,90,85,8,Renumbered to protect Madden 27 number
+15,49ers,17426,Isaac,Sopoaga,10,82,90,90,Kept original number
+15,49ers,14139,Moran,Norris,2,77,44,9,Renumbered to protect Madden 27 number
+16,Giants,17272,Eli,Manning,0,88,10,10,Kept original number
+16,Giants,28102,Ahmad,Bradshaw,1,82,44,2,Renumbered to protect Madden 27 number
+16,Giants,27958,Steve,Smith,3,88,12,12,Kept original number
+16,Giants,28352,Mario,Manningham,3,83,82,3,Renumbered to protect Madden 27 number
+16,Giants,16979,David,Diehl,5,76,66,66,Kept original number
+16,Giants,17355,Shawn,Andrews,5,72,73,73,Kept original number
+16,Giants,28165,Adam,Koets,7,69,61,50,Renumbered to protect Madden 27 number
+16,Giants,26688,Justin,Tuck,10,92,91,91,Kept original number
+16,Giants,16672,Osi,Umenyiora,11,84,72,51,Renumbered to protect Madden 27 number
+16,Giants,26854,Michael,Boley,13,80,59,59,Kept original number
+16,Giants,28510,Jonathan,Goff,14,78,54,4,Renumbered to protect Madden 27 number
+16,Giants,26757,Corey,Webster,16,90,23,23,Kept original number
+16,Giants,26751,Antrel,Rolle,17,83,26,26,Kept original number
+16,Giants,28455,Terrell,Thomas,16,82,24,24,Kept original number
+16,Giants,27375,Barry,Cofield,12,84,96,96,Kept original number
+16,Giants,26651,Chris,Canty,12,81,99,99,Kept original number
+16,Giants,28395,Kenny,Phillips,18,81,21,5,Renumbered to protect Madden 27 number
+16,Giants,27921,Aaron,Ross,16,79,31,31,Kept original number
+17,Jaguars,17284,Luke,McCown,0,71,12,1,Renumbered to protect Madden 27 number
+17,Jaguars,27231,Maurice,Jones-Drew,1,93,32,32,Kept original number
+17,Jaguars,28647,Montell,Owens,2,84,24,24,Kept original number
+17,Jaguars,27977,Jason,Hill,3,73,83,83,Kept original number
+17,Jaguars,17119,Kassim,Osgood,3,64,81,81,Kept original number
+17,Jaguars,1075,Brad,Meester,7,90,63,63,Kept original number
+17,Jaguars,28149,Uche,Nwaneri,8,84,77,50,Renumbered to protect Madden 27 number
+17,Jaguars,17372,Justin,Smiley,8,84,66,66,Kept original number
+17,Jaguars,15441,Aaron,Kampman,11,89,74,74,Kept original number
+17,Jaguars,1212,Tyson,Alualu,12,83,93,93,Kept original number
+17,Jaguars,17457,Daryl,Smith,14,92,52,52,Kept original number
+17,Jaguars,28111,Justin,Durant,15,84,56,56,Kept original number
+17,Jaguars,16673,Rashean,Mathis,16,89,27,27,Kept original number
+17,Jaguars,26786,Sean,Considine,18,72,37,37,Kept original number
+17,Jaguars,28454,Terrence,Wheatley,16,61,20,20,Kept original number
+17,Jaguars,27284,Marcedes,Lewis,4,87,89,89,Kept original number
+17,Jaguars,17519,Josh,Scobee,19,84,10,10,Kept original number
+17,Jaguars,17293,Greg,Jones,2,83,33,5,Renumbered to protect Madden 27 number
+17,Jaguars,16674,Vince,Manuwai,6,82,67,67,Kept original number
+18,Jets,27259,Kellen,Clemens,0,69,11,11,Kept original number
+18,Jets,27287,Santonio,Holmes,3,91,10,10,Kept original number
+18,Jets,26723,Braylon,Edwards,3,87,17,1,Renumbered to protect Madden 27 number
+18,Jets,27199,Nick,Mangold,7,99,74,50,Renumbered to protect Madden 27 number
+18,Jets,27246,D'Brickasha,Ferguson,5,91,60,60,Kept original number
+18,Jets,17260,Brandon,Moore,8,90,65,65,Kept original number
+18,Jets,28234,Mike,Devito,11,84,70,51,Renumbered to protect Madden 27 number
+18,Jets,26827,Sione,Pouha,12,82,91,91,Kept original number
+18,Jets,27984,David,Harris,14,94,52,52,Kept original number
+18,Jets,15755,Bart,Scott,14,91,57,57,Kept original number
+18,Jets,27908,Darrelle,Revis,16,98,24,24,Kept original number
+18,Jets,27200,Antonio,Cromartie,16,86,31,3,Renumbered to protect Madden 27 number
+18,Jets,28094,Jim,Leonhard,18,85,36,36,Kept original number
+18,Jets,28443,Dustin,Keller,4,84,81,81,Kept original number
+18,Jets,17331,Jerricho,Cotchery,3,83,89,89,Kept original number
+18,Jets,16633,Calvin,Pace,15,83,97,97,Kept original number
+18,Jets,27385,Brad,Smith,3,77,16,4,Renumbered to protect Madden 27 number
+18,Jets,27384,Eric,Smith,17,77,33,33,Kept original number
+19,Lions,20051,Matthew,Stafford,0,80,9,5,Renumbered to protect Madden 27 number
+19,Lions,28348,Kevin,Smith,1,72,34,34,Kept original number
+19,Lions,16723,Nate,Burleson,3,81,13,13,Kept original number
+19,Lions,16566,Bryant,Johnson,3,70,80,80,Kept original number
+19,Lions,27461,Rob,Sims,6,84,67,67,Kept original number
+19,Lions,17375,Stephen,Peterman,8,75,66,66,Kept original number
+19,Lions,28431,Donald,Thomas,8,74,74,74,Kept original number
+19,Lions,26389,Corey,Williams,12,85,99,99,Kept original number
+19,Lions,28469,Cliff,Avril,10,83,92,92,Kept original number
+19,Lions,17451,Landon,Johnson,15,70,55,6,Renumbered to protect Madden 27 number
+19,Lions,27272,Bobby,Carpenter,13,69,59,59,Kept original number
+19,Lions,24173,Erik,Coleman,18,79,37,37,Kept original number
+19,Lions,27917,Chris ,Houston,16,78,23,23,Kept original number
+19,Lions,27208,Tye,Hill,16,70,24,24,Kept original number
+19,Lions,27300,Tony,Scheffler,4,75,85,85,Kept original number
+19,Lions,28364,Lawrence,Jackson,10,75,94,94,Kept original number
+19,Lions,27966,Tony,Ugoh,5,69,71,71,Kept original number
+19,Lions,28138,Brandon,McDonald,16,68,33,33,Kept original number
+19,Lions,17480,Nathan,Vasher,16,68,30,30,Kept original number
+20,Packers,26668,Aaron,Rodgers,0,97,12,12,Kept original number
+20,Packers,28237,Ryan,Grant,1,83,25,2,Renumbered to protect Madden 27 number
+20,Packers,28054,Korey,Hall,2,74,35,35,Kept original number
+20,Packers,27397,Greg,Jennings,3,95,85,3,Renumbered to protect Madden 27 number
+20,Packers,28444,Jordy,Nelson,3,81,87,87,Kept original number
+20,Packers,17390,Scott,Wells,7,87,63,63,Kept original number
+20,Packers,27242,Daryn,Colledge,6,82,73,73,Kept original number
+20,Packers,27399,Jason,Spitz,7,80,72,72,Kept original number
+20,Packers,14261,Ryan,Pickett,10,83,79,79,Kept original number
+20,Packers,16567,Nick,Barnett,14,89,56,4,Renumbered to protect Madden 27 number
+20,Packers,27241,A.J.,Hawk,14,83,50,5,Renumbered to protect Madden 27 number
+20,Packers,26834,Nick,Collins,17,94,36,36,Kept original number
+20,Packers,1370,Charles,Woodson,16,93,21,6,Renumbered to protect Madden 27 number
+20,Packers,28236,Tramon,Williams,16,91,38,38,Kept original number
+20,Packers,28468,Jermichael,Finley,4,91,88,7,Renumbered to protect Madden 27 number
+20,Packers,28215,Desmond,Bishop,14,82,55,55,Kept original number
+20,Packers,28197,Atari,Bigby,18,78,20,20,Kept original number
+20,Packers,28010,James,Jones,3,77,89,89,Kept original number
+20,Packers,27377,Charlie,Peprah,18,76,26,26,Kept original number
+21,Panthers,28251,Matt,Moore,0,72,3,3,Kept original number
+21,Panthers,27228,DeAngelo,Williams,1,86,34,34,Kept original number
+21,Panthers,28340,Jonathan,Stewart,1,81,28,28,Kept original number
+21,Panthers,14165,Steve,Smith,3,92,89,89,Kept original number
+21,Panthers,27959,David,Clowney,3,70,87,87,Kept original number
+21,Panthers,16541,Jordan,Gross,5,91,69,69,Kept original number
+21,Panthers,27925,Ryan,Kalil,7,91,67,67,Kept original number
+21,Panthers,28407,Jeff,Otah,9,77,79,51,Renumbered to protect Madden 27 number
+21,Panthers,27948,Charles,Johnson,10,83,95,52,Renumbered to protect Madden 27 number
+21,Panthers,16692,Tyler,Brayton,11,77,96,96,Kept original number
+21,Panthers,27970,Jon,Beason,14,97,52,1,Renumbered to protect Madden 27 number
+21,Panthers,26761,Thomas,Davis,13,83,58,58,Kept original number
+21,Panthers,17472,Chris,Gamble,16,86,20,20,Kept original number
+21,Panthers,28457,Charles,Godfrey,18,84,30,12,Renumbered to protect Madden 27 number
+21,Panthers,27410,Richard,Marshall,16,81,31,31,Kept original number
+21,Panthers,14823,Jeremy,Shockey,4,82,80,80,Kept original number
+21,Panthers,27411,James,Anderson,15,82,50,13,Renumbered to protect Madden 27 number
+21,Panthers,28381,Dan,Connor,14,80,55,14,Renumbered to protect Madden 27 number
+21,Panthers,17178,Jason,Baker,20,79,7,15,Renumbered to protect Madden 27 number
+22,Patriots,1327,Tom,Brady,0,99,12,12,Kept original number
+22,Patriots,26433,Wes,Welker,3,96,83,83,Kept original number
+22,Patriots,15299,Deion,Branch,3,80,84,84,Kept original number
+22,Patriots,26706,Logan,Mankins,6,92,70,70,Kept original number
+22,Patriots,14214,Matt,Light,5,88,72,72,Kept original number
+22,Patriots,27361,Quinn,Ojinnaka,9,59,69,69,Kept original number
+22,Patriots,17417,Vince,Wilfork,12,96,75,50,Renumbered to protect Madden 27 number
+22,Patriots,16559,Ty,Warren,10,88,94,94,Kept original number
+22,Patriots,28376,Jerod,Mayo,14,90,51,51,Kept original number
+22,Patriots,1259,Brandon,Spikes,14,81,55,3,Renumbered to protect Madden 27 number
+22,Patriots,1260,Devin,McCourty,16,85,32,6,Renumbered to protect Madden 27 number
+22,Patriots,27926,Brandon,Meriweather,17,85,31,8,Renumbered to protect Madden 27 number
+22,Patriots,17169,Leigh,Bodden,16,81,23,23,Kept original number
+22,Patriots,27420,Stephen,Gostkowski,19,87,3,11,Renumbered to protect Madden 27 number
+22,Patriots,27080,Mike,Wright,11,86,99,99,Kept original number
+22,Patriots,14257,Marcus,Stroud,11,85,93,93,Kept original number
+22,Patriots,1253,Rob,Gronkowski,4,84,87,13,Renumbered to protect Madden 27 number
+22,Patriots,1254,Aaron,Hernandez,4,82,85,15,Renumbered to protect Madden 27 number
+23,Raiders,26672,Jason,Campbell,0,81,8,8,Kept original number
+23,Raiders,28339,Darren,McFadden,1,85,20,20,Kept original number
+23,Raiders,27942,Michael,Bush,1,74,29,29,Kept original number
+23,Raiders,28563,Chaz,Schilens,3,73,81,81,Kept original number
+23,Raiders,27982,Johnnie Lee,Higgins,3,72,15,4,Renumbered to protect Madden 27 number
+23,Raiders,17354,Robert,Gallery,6,87,76,76,Kept original number
+23,Raiders,28001,Samson,Satele,7,76,64,64,Kept original number
+23,Raiders,28016,Mario,Henderson,9,74,75,75,Kept original number
+23,Raiders,28514,Trevor ,Scott,11,80,91,91,Kept original number
+23,Raiders,27931,Jarvis,Moss,10,64,94,94,Kept original number
+23,Raiders,27274,Kamerion,Wimbley,15,86,96,10,Renumbered to protect Madden 27 number
+23,Raiders,27273,Thomas,Howard,13,74,53,53,Kept original number
+23,Raiders,16689,Nnamdi,Asomugha,16,97,21,21,Kept original number
+23,Raiders,28471,Tyvon,Branch,18,89,33,33,Kept original number
+23,Raiders,27279,Michael,Huff,17,84,24,24,Kept original number
+23,Raiders,27927,Zach,Miller,4,90,80,80,Kept original number
+23,Raiders,26835,Stanford,Routt,16,81,26,12,Renumbered to protect Madden 27 number
+23,Raiders,17069,Chris,Johnson,16,76,37,37,Kept original number
+23,Raiders,27315,Bruce,Gradkowski,0,74,5,13,Renumbered to protect Madden 27 number
+24,Rams,1270,Sam,Bradford,0,84,8,8,Kept original number
+24,Rams,17289,Steven,Jackson,1,92,39,39,Kept original number
+24,Rams,26726,Mark,Clayton,3,81,89,2,Renumbered to protect Madden 27 number
+24,Rams,28357,Donnie,Avery,3,80,17,4,Renumbered to protect Madden 27 number
+24,Rams,17376,Jacob,Bell,6,87,63,63,Kept original number
+24,Rams,16091,Hank,Fraley,8,81,65,50,Renumbered to protect Madden 27 number
+24,Rams,1273,Rodger,Saffold,5,77,76,76,Kept original number
+24,Rams,28359,Chris,Long,10,89,72,72,Kept original number
+24,Rams,12212,Fred,Robbins,12,83,98,98,Kept original number
+24,Rams,1241,Na'il,Diggs,15,77,53,6,Renumbered to protect Madden 27 number
+24,Rams,28588,David,Vobora,15,69,58,58,Kept original number
+24,Rams,26797,Ronald,Bartell,16,80,24,24,Kept original number
+24,Rams,27098,James,Butler,17,77,37,37,Kept original number
+24,Rams,1276,Jerome,Murphy,16,69,23,7,Renumbered to protect Madden 27 number
+24,Rams,17521,Donnie,Jones,20,88,5,10,Renumbered to protect Madden 27 number
+24,Rams,16577,Josh,Brown,19,86,3,11,Renumbered to protect Madden 27 number
+24,Rams,16111,James,Hall,11,77,96,96,Kept original number
+24,Rams,27435,Mark,Setterstrom,6,76,66,66,Kept original number
+24,Rams,27113,Billy,Bajema,4,74,47,47,Kept original number
+25,Ravens,28329,Joe,Flacco,0,87,5,5,Kept original number
+25,Ravens,28345,Ray,Rice,1,89,27,27,Kept original number
+25,Ravens,28045,Le'Ron,McClain,2,89,33,1,Renumbered to protect Madden 27 number
+25,Ravens,16587,Anquan,Boldin,3,90,81,6,Renumbered to protect Madden 27 number
+25,Ravens,26746,Brandon,Jones,3,68,17,17,Kept original number
+25,Ravens,27918,Ben,Grubbs,6,95,66,66,Kept original number
+25,Ravens,28013,Marshal,Yanda,8,85,73,73,Kept original number
+25,Ravens,28123,Jared,Gaither,9,82,71,50,Renumbered to protect Madden 27 number
+25,Ravens,27217,Haloti,Ngata,11,99,92,51,Renumbered to protect Madden 27 number
+25,Ravens,16678,Cory,Redding,10,83,93,52,Renumbered to protect Madden 27 number
+25,Ravens,17167,Jarret,Johnson,13,83,95,95,Kept original number
+25,Ravens,28646,Jameel,McClain,14,72,53,53,Kept original number
+25,Ravens,27441,Dawan,Landry,18,85,26,26,Kept original number
+25,Ravens,27022,Domonique,Foxworth,16,81,24,24,Kept original number
+25,Ravens,27988,Josh,Wilson,16,81,37,37,Kept original number
+25,Ravens,27443,Sam,Koch,20,96,4,10,Renumbered to protect Madden 27 number
+25,Ravens,28401,Tom,Zbikowski,17,77,28,28,Kept original number
+25,Ravens,27437,Chris,Chester,7,77,65,65,Kept original number
+25,Ravens,27821,Brandon,McKinney,12,72,91,54,Renumbered to protect Madden 27 number
+26,Redskins,16533,Rex,Grossman,0,75,8,8,Kept original number
+26,Redskins,1532,Mike,Sellers,2,82,45,1,Renumbered to protect Madden 27 number
+26,Redskins,14149,Santana,Moss,3,90,89,89,Kept original number
+26,Redskins,15717,Artis,Hicks,8,77,75,50,Renumbered to protect Madden 27 number
+26,Redskins,14194,Casey,Rabach,7,76,61,61,Kept original number
+26,Redskins,28260,Stephon,Heyer,9,68,74,74,Kept original number
+26,Redskins,14824,Albert,Haynesworth,12,87,92,92,Kept original number
+26,Redskins,15447,Ma'ake,Kemoeatu,12,78,96,96,Kept original number
+26,Redskins,1417,London,Fletcher,14,89,59,59,Kept original number
+26,Redskins,27238,Rocky,McIntosh,14,80,52,3,Renumbered to protect Madden 27 number
+26,Redskins,26798,O.J.,Atogwe,17,92,27,27,Kept original number
+26,Redskins,27906,LaRon,Landry,18,89,30,30,Kept original number
+26,Redskins,17471,DeAngelo,Hall,16,84,23,23,Kept original number
+26,Redskins,17348,Chris,Cooley,4,87,47,47,Kept original number
+26,Redskins,26753,Carlos,Rogers,16,81,22,7,Renumbered to protect Madden 27 number
+26,Redskins,28450,Fred,Davis,4,81,86,86,Kept original number
+26,Redskins,27909,Adam,Carriker,10,78,94,51,Renumbered to protect Madden 27 number
+26,Redskins,27449,Kedric,Golston,11,75,64,64,Kept original number
+26,Redskins,28525,Kareem,Moore,17,75,41,41,Kept original number
+27,Saints,27227,Reggie,Bush,1,78,25,25,Kept original number
+27,Saints,28228,Pierre,Thomas,1,77,23,2,Renumbered to protect Madden 27 number
+27,Saints,27459,Marques,Colston,3,88,12,4,Renumbered to protect Madden 27 number
+27,Saints,27551,Lance,Moore,3,83,16,16,Kept original number
+27,Saints,28412,Carl,Nicks,6,95,77,77,Kept original number
+27,Saints,16704,Jon,Stinchcomb,9,87,78,50,Renumbered to protect Madden 27 number
+27,Saints,15436,Jonathan,Goodwin,7,81,76,52,Renumbered to protect Madden 27 number
+27,Saints,17397,Will,Smith,11,89,91,91,Kept original number
+27,Saints,28367,Sedrick,Ellis,12,88,98,98,Kept original number
+27,Saints,17456,Jonathan,Vilma,14,88,51,5,Renumbered to protect Madden 27 number
+27,Saints,16642,Kawika,Mitchell,15,80,94,7,Renumbered to protect Madden 27 number
+27,Saints,17488,Jabari,Greer,16,90,33,33,Kept original number
+27,Saints,27453,Roman,Harper,18,86,41,41,Kept original number
+27,Saints,28393,Tracy,Porter,16,82,22,8,Renumbered to protect Madden 27 number
+27,Saints,17322,Devery,Henderson,3,81,19,19,Kept original number
+27,Saints,28599,Garrett,Hartley,19,78,5,9,Renumbered to protect Madden 27 number
+27,Saints,17150,Scott,Shanle,15,77,58,58,Kept original number
+27,Saints,28039,Jermon,Bushrod,5,77,74,74,Kept original number
+27,Saints,27922,Robert,Meachem,3,77,17,10,Renumbered to protect Madden 27 number
+28,Seahawks,27260,Charlie,Whitehurst,0,72,6,6,Kept original number
+28,Seahawks,27912,Marshawn,Lynch,1,81,24,24,Kept original number
+28,Seahawks,27464,Ben,Obomanu,3,72,87,87,Kept original number
+28,Seahawks,26615,Chris,Spencer,7,78,65,65,Kept original number
+28,Seahawks,28615,Tyler,Polumbus,6,73,78,78,Kept original number
+28,Seahawks,17374,Sean,Locklear,9,71,75,50,Renumbered to protect Madden 27 number
+28,Seahawks,27968,Brandon,Mebane,12,85,92,92,Kept original number
+28,Seahawks,26860,Chris,Clemons,10,83,91,51,Renumbered to protect Madden 27 number
+28,Seahawks,26803,Lofa,Tatupu,14,86,51,2,Renumbered to protect Madden 27 number
+28,Seahawks,28638,David,Hawthorne,15,82,57,57,Kept original number
+28,Seahawks,27204,Kelly,Jennings,16,75,21,7,Renumbered to protect Madden 27 number
+28,Seahawks,28372,Red,Bryant,11,81,79,79,Kept original number
+28,Seahawks,27069,Leroy,Hill,15,81,56,56,Kept original number
+28,Seahawks,29789,Junior,Siavii,12,80,94,94,Kept original number
+28,Seahawks,27064,Colin,Cole,12,78,90,90,Kept original number
+28,Seahawks,27367,Michael,Robinson,2,76,26,8,Renumbered to protect Madden 27 number
+28,Seahawks,28445,John,Carlson,4,75,89,89,Kept original number
+28,Seahawks,28569,Justin,Forsett,1,75,20,20,Kept original number
+29,Steelers,16525,Byron,Leftwich,0,70,4,1,Renumbered to protect Madden 27 number
+29,Steelers,28341,Rashard,Mendenhall,1,85,34,34,Kept original number
+29,Steelers,1684,Hines,Ward,3,91,86,86,Kept original number
+29,Steelers,15294,Antwaan,Randle El,3,78,82,82,Kept original number
+29,Steelers,17359,Max,Starks,5,82,78,78,Kept original number
+29,Steelers,26696,Chris,Kemoeatu,6,75,68,50,Renumbered to protect Madden 27 number
+29,Steelers,27391,Jonathan,Scott,5,72,72,72,Kept original number
+29,Steelers,12205,Aaron,Smith,10,94,91,91,Kept original number
+29,Steelers,14265,Casey,Hampton,12,94,98,98,Kept original number
+29,Steelers,26470,James,Harrison,15,98,92,92,Kept original number
+29,Steelers,27995,LaMarr,Woodley,13,94,56,2,Renumbered to protect Madden 27 number
+29,Steelers,16548,Troy,Polamalu,18,98,43,43,Kept original number
+29,Steelers,16712,Ike,Taylor,16,85,24,7,Renumbered to protect Madden 27 number
+29,Steelers,17085,Ryan,Clark,17,82,25,25,Kept original number
+29,Steelers,15741,Brett,Keisel,11,92,99,99,Kept original number
+29,Steelers,27923,Lawrence,Timmons,14,89,94,94,Kept original number
+29,Steelers,26713,Heath,Miller,4,86,83,83,Kept original number
+29,Steelers,15312,Larry,Foote,14,81,50,10,Renumbered to protect Madden 27 number
+29,Steelers,28028,Daniel,Sepulveda,20,79,9,12,Renumbered to protect Madden 27 number
+30,Titans,988,Kerry,Collins,0,77,5,5,Kept original number
+30,Titans,27558,Ahmard,Hall,2,88,45,45,Kept original number
+30,Titans,1762,Randy,Moss,3,87,84,2,Renumbered to protect Madden 27 number
+30,Titans,17111,Justin,Gage,3,75,12,12,Kept original number
+30,Titans,26667,Michael,Roos,5,92,71,71,Kept original number
+30,Titans,24163,Jake,Scott,8,84,73,52,Renumbered to protect Madden 27 number
+30,Titans,28031,Leroy,Harris,6,79,64,64,Kept original number
+30,Titans,26489,Tony,Brown,12,85,97,97,Kept original number
+30,Titans,1314,Derrick,Morgan,11,80,90,54,Renumbered to protect Madden 27 number
+30,Titans,27474,Stephen,Tulloch,14,91,55,7,Renumbered to protect Madden 27 number
+30,Titans,15288,Will,Witherspoon,15,85,92,92,Kept original number
+30,Titans,27895,Cortland,Finnegan,16,90,31,31,Kept original number
+30,Titans,27986,Michael,Griffin,17,88,33,8,Renumbered to protect Madden 27 number
+30,Titans,15285,Chris,Hope,18,86,24,9,Renumbered to protect Madden 27 number
+30,Titans,27072,Rob,Bironas,19,95,2,10,Renumbered to protect Madden 27 number
+30,Titans,26810,Bo,Scaife,4,79,80,80,Kept original number
+30,Titans,1316,Alterraun,Verner,16,77,20,13,Renumbered to protect Madden 27 number
+30,Titans,24193,Eugene,Amano,7,76,54,56,Renumbered to protect Madden 27 number
+30,Titans,28204,Jovan,Haye,12,76,75,57,Renumbered to protect Madden 27 number
+31,Vikings,27261,Tarvaris,Jackson,0,71,7,4,Renumbered to protect Madden 27 number
+31,Vikings,27899,Adrian,Peterson,1,95,28,28,Kept original number
+31,Vikings,17323,Bernard,Berrian,3,78,87,6,Renumbered to protect Madden 27 number
+31,Vikings,27823,Greg,Camarillo,3,73,85,85,Kept original number
+31,Vikings,28425,John,Sullivan,7,76,65,65,Kept original number
+31,Vikings,17377,Anthony,Herrera,8,72,64,50,Renumbered to protect Madden 27 number
+31,Vikings,27485,Ryan,Cook,8,70,62,62,Kept original number
+31,Vikings,16545,Kevin,Williams,12,97,93,93,Kept original number
+31,Vikings,26415,Jared,Allen,11,95,69,69,Kept original number
+31,Vikings,27240,Chad,Greenway,15,89,52,52,Kept original number
+31,Vikings,16550,E.J.,Henderson,14,89,56,56,Kept original number
+31,Vikings,27201,Cedric,Griffin,16,81,23,8,Renumbered to protect Madden 27 number
+31,Vikings,28635,Husain,Abdullah,18,77,39,39,Kept original number
+31,Vikings,17504,Madieu,Williams,17,71,20,20,Kept original number
+31,Vikings,27265,Ray,Edwards,10,87,91,91,Kept original number
+31,Vikings,16978,Visanthe,Shiancoe,4,84,81,81,Kept original number
+31,Vikings,29846,Naufahu,Tahi,2,77,38,38,Kept original number
+31,Vikings,16542,Jimmy,Kennedy,12,75,73,73,Kept original number
+32,Texans,17275,Matt,Schaub,0,88,8,8,Kept original number
+32,Texans,28347,Steve,Slaton,1,71,20,20,Kept original number
+32,Texans,16527,Andre,Johnson,3,97,80,80,Kept original number
+32,Texans,27490,David,Anderson,3,67,89,89,Kept original number
+32,Texans,27249,Eric,Winston,9,87,73,73,Kept original number
+32,Texans,16649,Wade,Smith,6,86,74,74,Kept original number
+32,Texans,26770,Chris,Myers,7,82,55,50,Renumbered to protect Madden 27 number
+32,Texans,27097,Antonio,Smith,10,85,94,94,Kept original number
+32,Texans,27920,Amobi,Okoye,10,74,91,91,Kept original number
+32,Texans,27271,DeMeco,Ryans,14,90,59,59,Kept original number
+32,Texans,27267,Mario,Williams,13,87,90,90,Kept original number
+32,Texans,27277,Bernard,Pollard,18,80,31,31,Kept original number
+32,Texans,27218,Jason,Allen,16,75,30,30,Kept original number
+32,Texans,28518,Dominique,Barber,18,68,34,34,Kept original number
+32,Texans,27487,Owen,Daniels,4,86,81,4,Renumbered to protect Madden 27 number
+32,Texans,28442,Duane,Brown,5,79,76,76,Kept original number
+32,Texans,28069,Kasey,Studdard,6,76,64,64,Kept original number
+32,Texans,28317,Mike,Brisiel,8,75,65,65,Kept original number
